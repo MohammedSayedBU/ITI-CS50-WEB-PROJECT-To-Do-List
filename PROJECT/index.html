@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="container">
+
+  <div id="headerbox">
+    <header id="header">To-Do List</header>
+  </div>
+
+  <div id="addbuttonbox">
+    <button id="addbutton">
+      <img src="plus.png" id="addlogo" alt="Add" />
+    </button>
+    <label id="addlabel" for="addbutton">Add a New Task</label>
+  </div>
+
+  <!-- Scrollable tasks -->
+  <div id="tasklist" style="display: none"></div>
+
+  <!-- Buttons -->
+  <div class="buttonsdiv">
+    <button id="donetasksbtn">Remove</button>
+    <button id="checkallbtn">Check All</button>
+    <button id="uncheckallbtn">Uncheck All</button>
+  </div>
+
+</div>
+
+  <script src="main.js"></script>
+</body>
+</html>
